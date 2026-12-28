@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICST Student Results</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Student Results</h1>
+    <p class="intro">Manage student marks and view their grades.</p>
+
+    <form id="add-form">
+      <label for="name">Student name</label>
+      <input id="name" name="name" type="text" maxlength="50" required>
+      <label for="marks">Marks</label>
+      <input id="marks" name="marks" type="number" min="0" max="100" step="1" required>
+      <label for="module">Module</label>
+      <select id="module" name="module_code">
+        <option value="HDIT 12103">Website Design and Development</option>
+        <option value="HDIT 12104">Database Systems</option>
+        <option value="HDIT 12105">Networking</option>
+      </select>
+      <button type="submit">Add student</button>
+    </form>
+
+    <p id="message" role="status"></p>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>ID</th><th>Name</th><th>Marks</th><th>Grade</th><th>Module</th><th>Action</th></tr>
+        </thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+    <p id="summary"></p>
+    <h2>Module summary</h2>
+    <ul id="module-summary"></ul>
+  </main>
+</body>
+</html>
